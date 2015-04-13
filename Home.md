@@ -6,4 +6,4 @@ Welcome to the sandpit wiki!
 http://git-scm.com/book/en/v2/Git-Branching-Basic-Branching-and-Merging
 
 ## Git/Bash configurations
-[[Git/Bash]]
+[[Git-Bash]]
